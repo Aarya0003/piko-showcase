@@ -1,10 +1,10 @@
-# Banto — a local-first AI agent for your Windows PC
+# Piko — a local-first AI agent for your Windows PC
 
-> **Showcase repository.** Banto (formerly Mochi) is a private project, so its source code is not public. This repo documents what it does, how it's built and how it's tested. Happy to walk through the code live in an interview: [linkedin.com/in/aarya-j](https://www.linkedin.com/in/aarya-j).
+> **Showcase repository.** Piko (formerly Banto, and before that Mochi) is a private project, so its source code is not public. This repo documents what it does, how it's built and how it's tested. Happy to walk through the code live in an interview: [linkedin.com/in/aarya-j](https://www.linkedin.com/in/aarya-j).
 
-You type or say a request, like "open VS Code", "find my machine-learning PDFs and summarise them" or "remind me before my next meeting", and Banto does it on the PC, in one step or as a multi-step task. Language models run **on the PC through Ollama**; cloud models are optional and use your own keys. **Every change it makes to the PC goes through one safety kernel** that rates the risk, asks first when it matters, records what happened and can undo it.
+You type or say a request, like "open VS Code", "find my machine-learning PDFs and summarise them" or "remind me before my next meeting", and Piko does it on the PC, in one step or as a multi-step task. Language models run **on the PC through Ollama**; cloud models are optional and use your own keys. **Every change it makes to the PC goes through one safety kernel** that rates the risk, asks first when it matters, records what happened and can undo it.
 
-![Banto dashboard](docs/screenshots/dashboard.png)
+![Piko dashboard](docs/screenshots/dashboard.png)
 
 <sub>Screenshots are from a test run with simulated system readings and the language model switched off (hence the banner). No personal data.</sub>
 
